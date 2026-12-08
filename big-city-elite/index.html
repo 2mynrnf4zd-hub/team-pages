@@ -35,6 +35,11 @@ h1 { font-family: var(--display); font-weight: 700; font-size: clamp(34px, 7vw, 
 .dates { white-space: nowrap; font-family: var(--display); font-weight: 700; font-size: 21px; line-height: 1.05; font-variant-numeric: tabular-nums; }
 .what { min-width: 0; }
 .what h3 { margin: 0 0 4px; font-size: 17px; font-weight: 600; text-wrap: balance; }
+.tpage { margin: 10px 0 0; }
+.tpage a { display: inline-block; padding: 7px 14px; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600;
+  font-size: 14px; text-decoration: none; }
+:root[data-theme="dark"] .tpage a { color: #0d1220; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tpage a { color: #0d1220; } }
 .where { margin: 4px 0 0; font-weight: 500; }
 .address { margin: 0; color: var(--muted); font-size: 13px; }
 .chip { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px;
@@ -157,7 +162,7 @@ The player needs the GEVA Junior Competition Player membership and the Big City 
   <h2 class="section-h" id="tournaments-h">Tournaments</h2>
   <section class="month"><h2>December 2026</h2><ol class="events"><li class="event">
   <div class="side"><img class="ticon logo" src="logos/d78324a89d904a29aba20d05fae85fce.png?v=e6d4c83e" alt=""><div class="when"><span class="days">Sat</span><span class="dates">Dec 12</span></div></div>
-  <div class="what"><h3>GEVA Power League Play-In 1</h3><p class="where">Sportime Bethpage</p><p class="address">4105 Hempstead Turnpike, Bethpage, NY 11714</p></div>
+  <div class="what"><h3>GEVA Power League Play-In 1</h3><p class="where">Sportime Bethpage</p><p class="address">4105 Hempstead Turnpike, Bethpage, NY 11714</p><p class="tpage"><a href="t/d78324a89d904a29aba20d05fae85fce/">Tournament page <span aria-hidden="true">→</span></a></p></div>
   <div class="hotel none"><span class="label">Hotel</span><p>No hotel needed</p></div>
   <div class="rsvp"><div class="ride"><p><span class="ico" aria-hidden="true">🚗</span><b>Can offer a ride</b> · 2 seats</p><ul><li><span class="who">Elina/Josh</span> <span class="n">· 2 seats</span><span class=note>“Taking <b>Honor</b>. We have 2 seats open (Brooklyn Heights).”</span></li></ul></div><div class="actions"><button type="button" class="act" data-kind="need" data-tid="d78324a89d904a29aba20d05fae85fce" data-event="GEVA Power League Play-In 1" data-date="2026-12-12">Need a ride</button><button type="button" class="act" data-kind="offer" data-tid="d78324a89d904a29aba20d05fae85fce" data-event="GEVA Power League Play-In 1" data-date="2026-12-12">Can offer a ride</button><button type="button" class="act quiet-act" data-kind="absent" data-tid="d78324a89d904a29aba20d05fae85fce" data-event="GEVA Power League Play-In 1" data-date="2026-12-12">Not attending</button></div></div>
 </li><li class="event">
