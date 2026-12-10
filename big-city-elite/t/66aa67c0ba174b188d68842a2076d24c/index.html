@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website"><meta property="og:title" content="Big City Jersey Jamboree · B14U Elite">
+<meta property="og:description" content="Schedule and pools">
+<title>Big City Jersey Jamboree · B14U Elite</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root { --bg: #f2f4f8; --surface: #fff; --ink: #141a29; --muted: #5a6377; --line: #dde2eb; --accent: #1f4fd1; --gold: #f2b705;
+  --win: #1b7f3b; --loss: #b42318; --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d1220; --surface: #161d2e; --ink: #edf0f6; --muted: #9aa4b8; --line: #27304a;
+  --accent: #7ea2ff; --gold: #f2c23a; --win: #5fd38a; --loss: #ff7a70; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 20px max(16px, env(safe-area-inset-left)) 40px; }
+a { color: var(--accent); }
+.know { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+.back { margin: 0 0 10px; font-size: 14px; } .back a { text-decoration: none; font-weight: 600; }
+header { display: grid; gap: 4px; padding-bottom: 16px; border-bottom: 3px solid var(--gold); }
+.kicker, .label { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.label { display: block; font-size: 11px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(32px, 7vw, 50px); line-height: 1.02; margin: 0; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 22px; letter-spacing: .03em; text-transform: uppercase; margin: 0 0 8px; }
+h3 { margin: 0 0 8px; font-size: 16px; }
+header p { margin: 4px 0 0; } .where { color: var(--muted); }
+.record { font-family: var(--display); font-size: 28px; font-weight: 700; }
+.card { margin-top: 16px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.card.next { border: 2px solid var(--gold); } .card.next p { margin: 2px 0 0; } .big { font-family: var(--display); font-size: 26px; font-weight: 700; }
+.section-h { margin-top: 24px; }
+.muted { color: var(--muted); } .small { font-size: 13px; margin: 0 0 6px; }
+ul.matches { list-style: none; margin: 0; padding: 0; }
+ul.matches li { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr) auto; gap: 4px 12px; padding: 8px 0; border-top: 1px solid var(--line); align-items: baseline; }
+ul.matches li:first-child { border-top: none; }
+ul.matches li.ours { background: color-mix(in srgb, var(--gold) 12%, transparent); }
+.when { color: var(--muted); font-size: 13px; }
+.court { display: block; font-weight: 700; color: var(--ink); font-size: 14px; }
+.card.next .court { font-size: 18px; } .score { font-variant-numeric: tabular-nums; font-size: 13px; text-align: right; }
+.score.won { color: var(--win); font-weight: 600; } .score.lost { color: var(--loss); }
+.teams .won { font-weight: 700; } .teams .us { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; }
+.duties .jobs { display: flex; flex-wrap: wrap; gap: 2px 12px; grid-column: 2 / -1; font-size: 14px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 8px; font-variant-numeric: tabular-nums; }
+th, td { padding: 5px 6px; text-align: center; border-bottom: 1px solid var(--line); } th { font-size: 12px; color: var(--muted); }
+.left { text-align: left; } tr.us td { font-weight: 700; }
+.hlogo { height: 1.1em; width: auto; max-width: 1.8em; object-fit: contain; vertical-align: -0.15em; margin-right: 4px; }
+.tlogo { width: 20px; height: 20px; object-fit: contain; vertical-align: -5px; margin-right: 6px; }
+footer { margin-top: 24px; color: var(--muted); font-size: 13px; }
+.bracket { display: flex; gap: 28px; overflow-x: auto; padding: 4px 2px 10px; -webkit-overflow-scrolling: touch; }
+.b-round { display: flex; flex-direction: column; flex: 0 0 200px; }
+.b-round-h { font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.b-col { flex: 1; display: flex; flex-direction: column; justify-content: space-around; gap: 12px; }
+.b-pair { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-around; gap: 12px; }
+.b-pair:not(.single)::after { content: ""; position: absolute; right: -15px; top: 25%; bottom: 25%; width: 14px; border: 2px solid var(--line); border-left: none; border-radius: 0 7px 7px 0; }
+.b-round.played + .b-round.played .b-match::before { content: ""; position: absolute; left: -15px; top: 50%; width: 14px; border-top: 2px solid var(--line); }
+.b-match, .b-box { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 6px 9px; }
+.b-match.ours { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
+.b-title, .b-box-h { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.b-box.through { border-color: color-mix(in srgb, var(--win) 55%, var(--line)); } .b-box.out { opacity: .75; }
+.b-team { padding: 2px 0; font-size: 14px; }
+.b-row { display: flex; align-items: center; gap: 6px; min-height: 24px; }
+.b-row .tlogo { margin-right: 0; flex: none; }
+.b-team.us .b-name, .b-team.won .b-name { font-weight: 700; } .b-team.lost { opacity: .5; }
+.b-slot { font-size: 11px; color: var(--muted); margin: -2px 0 2px 26px; }
+.b-when { margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+.b-ref { font-size: 12px; color: var(--muted); margin-top: 2px; } .b-ref .tlogo { width: 16px; height: 16px; vertical-align: -4px; margin-right: 4px; }
+@media (max-width: 560px) { ul.matches li { grid-template-columns: 1fr auto; } ul.matches li .when { grid-column: 1 / -1; }
+  .duties .jobs { grid-column: 1 / -1; } }
+</style></head><body><div class="wrap">
+  <p class="back"><a href="../../">← B14U Elite parents' page</a></p>
+  <header><span class="kicker">Sunday, Dec 13</span>
+    <h1><img class="hlogo" src="../../logos/66aa67c0ba174b188d68842a2076d24c.png?v=d0b9e980" alt=""> Big City Jersey Jamboree</h1>
+    <p class="where">The Infiniti Sports Club<br>12 Wright Way, Oakland, NJ 07436</p></header>
+  <section class="card next"><span class="label">Next game</span><p class="big">Sun, Dec 13 · 10:00 AM</p><p><span class="court">Court 3</span></p><p>vs M14UE</p></section><section class="card"><h2>Good to know</h2><ul class="know"><li>Arrive by 9:30 AM; scrimmages run 10:00 AM to about 4:00 PM on 3 courts.</li><li>Scrimmages, not matches: two sets to 25 (cap 27) or 50 minutes, whichever comes first.</li><li>Players stay on site for all their matches and work assignments. Bring every uniform piece.</li><li>Pizza lunch is provided for the players (pack a lunch for dietary needs). Bring snacks; no glass containers.</li><li>Bleachers are limited and have no backs: bring a folding chair. Plenty of parking, with overflow at the school next door.</li></ul></section><section class="card"><h2>Our games</h2><ul class="matches"><li><span class="when">Sun, Dec 13 · 10:00 AM<span class="court">Court 3</span></span><span class="teams">vs M14UE</span><span class="score "></span></li><li><span class="when">Sun, Dec 13 · 2:00 PM<span class="court">Court 1</span></span><span class="teams">vs B15U</span><span class="score "></span></li><li><span class="when">Sun, Dec 13 · 3:00 PM<span class="court">Court 2</span></span><span class="teams">vs M15UE</span><span class="score "></span></li></ul></section><section class="card"><h2>Our work assignments</h2><p class="muted small">Big City is the work team for these matches.</p><ul class="matches duties"><li><span class="when">11:00 AM<span class="court">Court 2</span></span><span class="teams">M13U <span class="muted">v</span> B14U</span></li><li><span class="when">12:00 PM<span class="court">Court 2</span></span><span class="teams">B13U <span class="muted">v</span> Q14U</span></li></ul></section><h2 class="section-h">Pools &amp; brackets</h2><section class="card"><h3>Scrimmage schedule</h3><ul class="matches"><li class=""><span class="when">10:00 AM<span class="court">Court 1</span></span><span class="teams"><span class=" ">M13U</span> <span class="muted">v</span> <span class=" ">B13U</span> <span class="muted">· ref: B15U</span></span><span class="score"></span></li><li class=""><span class="when">10:00 AM<span class="court">Court 2</span></span><span class="teams"><span class=" ">M14U</span> <span class="muted">v</span> <span class=" ">B14U</span> <span class="muted">· ref: B15UE</span></span><span class="score"></span></li><li class="ours"><span class="when">10:00 AM<span class="court">Court 3</span></span><span class="teams"><span class=" ">M14UE</span> <span class="muted">v</span> <span class=" us">B14UE</span> <span class="muted">· ref: M15U</span></span><span class="score"></span></li><li class=""><span class="when">11:00 AM<span class="court">Court 1</span></span><span class="teams"><span class=" ">M14U</span> <span class="muted">v</span> <span class=" ">Q14U</span> <span class="muted">· ref: B13U</span></span><span class="score"></span></li><li class="ours"><span class="when">11:00 AM<span class="court">Court 2</span></span><span class="teams"><span class=" ">M13U</span> <span class="muted">v</span> <span class=" ">B14U</span> <span class="muted">· ref: B14UE</span></span><span class="score"></span></li><li class=""><span class="when">11:00 AM<span class="court">Court 3</span></span><span class="teams"><span class=" ">M15U</span> <span class="muted">v</span> <span class=" ">B15U</span> <span class="muted">· ref: M14UE</span></span><span class="score"></span></li><li class=""><span class="when">12:00 PM<span class="court">Court 1</span></span><span class="teams"><span class=" ">M13U</span> <span class="muted">v</span> <span class=" ">M14U</span> <span class="muted">· ref: B14U</span></span><span class="score"></span></li><li class="ours"><span class="when">12:00 PM<span class="court">Court 2</span></span><span class="teams"><span class=" ">B13U</span> <span class="muted">v</span> <span class=" ">Q14U</span> <span class="muted">· ref: B14UE</span></span><span class="score"></span></li><li class=""><span class="when">12:00 PM<span class="court">Court 3</span></span><span class="teams"><span class=" ">M15UE</span> <span class="muted">v</span> <span class=" ">B15UE</span> <span class="muted">· ref: B15U</span></span><span class="score"></span></li><li class=""><span class="when">1:00 PM<span class="court">Court 1</span></span><span class="teams"><span class=" ">B13U</span> <span class="muted">v</span> <span class=" ">M14U</span> <span class="muted">· ref: M13U</span></span><span class="score"></span></li><li class=""><span class="when">1:00 PM<span class="court">Court 2</span></span><span class="teams"><span class=" ">B14U</span> <span class="muted">v</span> <span class=" ">Q14U</span> <span class="muted">· ref: M15UE</span></span><span class="score"></span></li><li class=""><span class="when">1:00 PM<span class="court">Court 3</span></span><span class="teams"><span class=" ">M14UE</span> <span class="muted">v</span> <span class=" ">M15U</span> <span class="muted">· ref: B15UE</span></span><span class="score"></span></li><li class="ours"><span class="when">2:00 PM<span class="court">Court 1</span></span><span class="teams"><span class=" us">B14UE</span> <span class="muted">v</span> <span class=" ">B15U</span> <span class="muted">· ref: M14U</span></span><span class="score"></span></li><li class=""><span class="when">2:00 PM<span class="court">Court 2</span></span><span class="teams"><span class=" ">M15UE</span> <span class="muted">v</span> <span class=" ">M15U</span> <span class="muted">· ref: Q14U</span></span><span class="score"></span></li><li class=""><span class="when">2:00 PM<span class="court">Court 3</span></span><span class="teams"><span class=" ">M14UE</span> <span class="muted">v</span> <span class=" ">B15UE</span> <span class="muted">· ref: B13U</span></span><span class="score"></span></li><li class=""><span class="when">3:00 PM<span class="court">Court 1</span></span><span class="teams"><span class=" ">B15UE</span> <span class="muted">v</span> <span class=" ">B15U</span> <span class="muted">· ref: B14U</span></span><span class="score"></span></li><li class="ours"><span class="when">3:00 PM<span class="court">Court 2</span></span><span class="teams"><span class=" us">B14UE</span> <span class="muted">v</span> <span class=" ">M15UE</span> <span class="muted">· ref: M13U</span></span><span class="score"></span></li></ul></section>
+  <footer><p>Updated December 10, 2026. Times and courts can change on the day.</p></footer>
+</div></body></html>
