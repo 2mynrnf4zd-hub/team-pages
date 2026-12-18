@@ -34,8 +34,10 @@ header p { margin: 4px 0 0; } .where { color: var(--muted); }
 ul.matches { list-style: none; margin: 0; padding: 0; }
 ul.matches li { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr) auto; gap: 4px 12px; padding: 8px 0; border-top: 1px solid var(--line); align-items: baseline; }
 ul.matches li:first-child { border-top: none; }
-ul.matches li.ours { background: color-mix(in srgb, var(--gold) 14%, transparent); }
-ul.matches li.work { background: color-mix(in srgb, var(--workc) 12%, transparent); }   /* matches we work: blue (12/18/2026) */
+/* Our games outlined gold, matches we work blue (Josh, 12/18/2026: borders, not highlights) */
+ul.matches li.ours, ul.matches li.work { border: 2px solid var(--gold); border-radius: 8px; padding: 8px 10px; margin: 6px 0; }
+ul.matches li.work { border-color: var(--workc); }
+ul.matches li.ours + li, ul.matches li.work + li { border-top: none; }
 .hl-key { font-size: 12px; color: var(--muted); margin: -4px 0 10px; } .hl-key i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; vertical-align: -1px; margin: 0 4px 0 8px; }
 .when { color: var(--muted); font-size: 13px; }
 .court { display: block; font-weight: 700; color: var(--ink); font-size: 14px; }
