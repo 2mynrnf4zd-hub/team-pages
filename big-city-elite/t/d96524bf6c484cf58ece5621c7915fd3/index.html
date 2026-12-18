@@ -37,7 +37,8 @@ ul.matches li:first-child { border-top: none; }
 /* Our games outlined gold, matches we work blue (Josh, 12/18/2026: borders, not highlights) */
 ul.matches li.ours, ul.matches li.work { border: 2px solid var(--gold); border-radius: 8px; padding: 8px 10px; margin: 6px 0; }
 ul.matches li.work { border-color: var(--workc); }
-ul.matches li.ours + li, ul.matches li.work + li { border-top: none; }
+ul.matches li.ours + li:not(.ours):not(.work), ul.matches li.work + li:not(.ours):not(.work) { border-top: none; }   /* a bordered row after a bordered row keeps its top (12/18/2026) */
+.us-work { text-decoration: underline; text-decoration-color: var(--workc); text-decoration-thickness: 2px; }   /* us as the work team */
 .hl-key { font-size: 12px; color: var(--muted); margin: -4px 0 10px; } .hl-key i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; vertical-align: -1px; margin: 0 4px 0 8px; }
 .when { color: var(--muted); font-size: 13px; }
 .court { display: block; font-weight: 700; color: var(--ink); font-size: 14px; }
