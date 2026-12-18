@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root { --bg: #f2f4f8; --surface: #fff; --ink: #141a29; --muted: #5a6377; --line: #dde2eb; --accent: #1f4fd1; --gold: #f2b705;
-  --win: #1b7f3b; --loss: #b42318; --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --win: #1b7f3b; --loss: #b42318; --workc: #2f80ed; --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
   --body: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
 @media (prefers-color-scheme: dark) { :root { --bg: #0d1220; --surface: #161d2e; --ink: #edf0f6; --muted: #9aa4b8; --line: #27304a;
   --accent: #7ea2ff; --gold: #f2c23a; --win: #5fd38a; --loss: #ff7a70; color-scheme: dark; } }
@@ -34,7 +34,9 @@ header p { margin: 4px 0 0; } .where { color: var(--muted); }
 ul.matches { list-style: none; margin: 0; padding: 0; }
 ul.matches li { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr) auto; gap: 4px 12px; padding: 8px 0; border-top: 1px solid var(--line); align-items: baseline; }
 ul.matches li:first-child { border-top: none; }
-ul.matches li.ours { background: color-mix(in srgb, var(--gold) 12%, transparent); }
+ul.matches li.ours { background: color-mix(in srgb, var(--gold) 14%, transparent); }
+ul.matches li.work { background: color-mix(in srgb, var(--workc) 12%, transparent); }   /* matches we work: blue (12/18/2026) */
+.hl-key { font-size: 12px; color: var(--muted); margin: -4px 0 10px; } .hl-key i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; vertical-align: -1px; margin: 0 4px 0 8px; }
 .when { color: var(--muted); font-size: 13px; }
 .court { display: block; font-weight: 700; color: var(--ink); font-size: 14px; }
 .card.next .court { font-size: 18px; } .score { font-variant-numeric: tabular-nums; font-size: 13px; text-align: right; }
@@ -57,6 +59,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: 13px; }
 .b-round.played + .b-round.played .b-match::before { content: ""; position: absolute; left: -15px; top: 50%; width: 14px; border-top: 2px solid var(--line); }
 .b-match, .b-box { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 6px 9px; }
 .b-match.ours { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
+.b-match.work { border-color: var(--workc); box-shadow: 0 0 0 1px var(--workc); }
 .b-title, .b-box-h { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
 .b-box.through { border-color: color-mix(in srgb, var(--win) 55%, var(--line)); } .b-box.out { opacity: .75; }
 .b-team { padding: 2px 0; font-size: 14px; }
