@@ -64,7 +64,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: 13px; }
 .b-match.ours { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
 .b-match.work { border-color: var(--workc); box-shadow: 0 0 0 1px var(--workc); }
 /* Both cards of a pair the same height, so the lines meet their middles (12/19/2026: a 1st seed's short card) */
-.b-pair:not(.single) > .b-match { flex: 1 1 0; } .b-match.bye { display: flex; flex-direction: column; justify-content: center; }
+.b-pair:not(.single) { display: grid; grid-template-rows: 1fr 1fr; align-items: center; grid-template-columns: minmax(0, 1fr); width: 100%; }   /* each card centered in its half */
 .b-title, .b-box-h { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
 .b-box.through { border-color: color-mix(in srgb, var(--win) 55%, var(--line)); } .b-box.out { opacity: .75; }
 .b-team { padding: 2px 0; font-size: 14px; }
